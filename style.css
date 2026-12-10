@@ -1,0 +1,14 @@
+body {
+background-color: lightgreen;
+font-family: Arial, sans-serif;
+}
+
+.my-work {
+padding: 20px;
+}
+
+.work-card {
+background-color: white;
+padding: 20px;
+margin: 20px;
+border-radius: 10px;
